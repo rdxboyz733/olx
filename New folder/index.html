@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLX Clone - Login and Post Ad</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+
+<body>
+
+    <div class="container login-container" id="loginFormContainer">
+        <h2>Login to Post an Ad</h2>
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+            <p id="error-message"></p>
+        </form>
+    </div>
+
+    
+    <div class="container post-ad-container" id="postAdContainer">
+        <h2>Post Your Ad</h2>
+        <form id="postAdForm">
+            <label for="title">Ad Title:</label>
+            <input type="text" id="title" name="title" required>
+
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" rows="5" required></textarea>
+
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" required>
+
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+                <option value="electronics">Electronics</option>
+                <option value="furniture">Furniture</option>
+                <option value="vehicles">Vehicles</option>
+                <option value="real-estate">Real Estate</option>
+            </select>
+
+            <label for="image">Upload Image:</label>
+            <input type="file" id="image" name="image" accept="image/*" required>
+
+            <button type="submit">Post Ad</button>
+        </form>
+
+        
+        <div id="postedAdsContainer" class="posted-ads-container">
+            
+        </div>
+
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+
+</html>
